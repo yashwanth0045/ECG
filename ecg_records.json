@@ -1,0 +1,274 @@
+[
+  {
+    "PatientID": "1",
+    "Diagnosis": "myocardial_infarction_ecg_images",
+    "Confidence (%)": 95.76395416259766,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Regular",
+    "Timestamp": "2025-11-29T09:50:02.056790"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "post_mi_history_ecg_images",
+    "Confidence (%)": 90.84798431396484,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Regular",
+    "Timestamp": "2025-11-29T09:50:36.241402"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "post_mi_history_ecg_images",
+    "Confidence (%)": 92.96735382080078,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-11-29T09:56:19.045679"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "normal_ecg_images",
+    "Confidence (%)": 89.43135070800781,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2025-11-29T09:57:44.267570"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "abnormal_heartbeat_ecg_images",
+    "Confidence (%)": 62.345550537109375,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Arrhythmia",
+    "Timestamp": "2025-11-29T09:58:01.416822"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "abnormal_heartbeat_ecg_images",
+    "Confidence (%)": 83.10028076171875,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Arrhythmia",
+    "Timestamp": "2025-11-29T09:58:18.339568"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Abnormal Heartbeat Ecg Images",
+    "Confidence (%)": 62.345550537109375,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Arrhythmia",
+    "Timestamp": "2025-11-29T10:04:42.349031"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 95.662841796875,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2025-11-29T10:05:05.696896"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 91.60710144042969,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2025-11-29T10:05:57.763314"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Post Mi History Ecg Images",
+    "Confidence (%)": 82.7581787109375,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-11-29T10:06:07.377167"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Post Mi History Ecg Images",
+    "Confidence (%)": 92.96735382080078,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-11-29T10:09:22.029203"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "post_mi_history_ecg_images",
+    "Confidence (%)": 84.82569885253906,
+    "Heart Rate (BPM)": 0,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-11-29T10:15:56.271214"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Post Mi History Ecg Images",
+    "Confidence (%)": 90.18476867675781,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-11-29T10:18:46.956864"
+  },
+  {
+    "PatientID": "01",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 95.47398376464844,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2025-11-29T10:18:58.885979"
+  },
+  {
+    "PatientID": "PAT-01",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 95.47398376464844,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2025-12-03T09:51:53.759249"
+  },
+  {
+    "PatientID": "PAT-02",
+    "Diagnosis": "Myocardial Infarction Ecg Images",
+    "Confidence (%)": 95.46170806884766,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2025-12-03T09:55:27.545926"
+  },
+  {
+    "PatientID": "PAT-03",
+    "Diagnosis": "Post Mi History Ecg Images",
+    "Confidence (%)": 80.5138168334961,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2025-12-03T09:56:27.517324"
+  },
+  {
+    "PatientID": "07",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 95.47398376464844,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-01-10T10:12:22.027656"
+  },
+  {
+    "PatientID": "11",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 93.41860961914062,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-01-10T10:52:42.456925"
+  },
+  {
+    "PatientID": "11",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 93.41860961914062,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-01-10T10:52:45.607752"
+  },
+  {
+    "PatientID": "11",
+    "Diagnosis": "Abnormal Heartbeat Ecg Images",
+    "Confidence (%)": 88.45713806152344,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Arrhythmia",
+    "Timestamp": "2026-01-10T10:53:35.746837"
+  },
+  {
+    "PatientID": "11",
+    "Diagnosis": "Myocardial Infarction Ecg Images",
+    "Confidence (%)": 95.46170806884766,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-01-10T10:54:15.031763"
+  },
+  {
+    "PatientID": "PAT_test_1",
+    "Diagnosis": "Abnormal Heartbeat Ecg Images",
+    "Confidence (%)": 94.5059814453125,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Arrhythmia",
+    "Timestamp": "2026-04-07T19:34:56.085247"
+  },
+  {
+    "PatientID": "PAT_test_2",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 93.79129028320312,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-04-07T19:35:40.619968"
+  },
+  {
+    "PatientID": "PAT_test_3",
+    "Diagnosis": "Post Mi History Ecg Images",
+    "Confidence (%)": 81.82872772216797,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Post MI",
+    "Timestamp": "2026-04-07T19:36:07.795944"
+  },
+  {
+    "PatientID": "PAT_125",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 91.80304718017578,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-04-07T21:01:38.659247"
+  },
+  {
+    "PatientID": "PAT_125",
+    "Diagnosis": "Normal Ecg Images",
+    "Confidence (%)": 93.86532592773438,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Normal Sinus Rhythm",
+    "Timestamp": "2026-04-07T21:02:20.169006"
+  },
+  {
+    "PatientID": "pat1",
+    "Diagnosis": "Myocardial Infarction Ecg Images",
+    "Confidence (%)": 95.46170806884766,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T12:42:12.117390"
+  },
+  {
+    "PatientID": "pat45",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 94.06300354003906,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T12:47:20.956150"
+  },
+  {
+    "PatientID": "par4",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 94.19024658203125,
+    "Heart Rate (BPM)": 225,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T12:49:42.260189"
+  },
+  {
+    "PatientID": "par4",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 94.19024658203125,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T12:53:33.777257"
+  },
+  {
+    "PatientID": "yashwanth HV",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 95.41737365722656,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T13:27:33.787152"
+  },
+  {
+    "PatientID": "yashwanth HV",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 95.41737365722656,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T13:28:47.675755"
+  },
+  {
+    "PatientID": "yashwanth v",
+    "Diagnosis": "Myocardial Infarction (MI)",
+    "Confidence (%)": 93.01798248291016,
+    "Heart Rate (BPM)": 150,
+    "Rhythm": "Abnormal - Myocardial Infarction",
+    "Timestamp": "2026-04-12T13:40:12.373323"
+  }
+]
